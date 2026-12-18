@@ -1,0 +1,6 @@
+{
+  "name": "EventSaathi",
+  "description": "Har Event Ka Apna Saathi — Indian DJ, Sound, Lighting and Event Services Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
